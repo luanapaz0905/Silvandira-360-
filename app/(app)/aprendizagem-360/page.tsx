@@ -1,5 +1,8 @@
-import { Learning360 } from "@/components/learning/learning-360";
-
-export default function Aprendizagem360Page() {
-  return <Learning360 />;
+export default function Page() {
+  return (
+    <div className="p-8">
+      <h1 className="text-2xl font-bold">Aprendizagem 360</h1>
+      <p>Módulo em desenvolvimento.</p>
+    </div>
+  );
 }
